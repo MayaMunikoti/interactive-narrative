@@ -1,0 +1,412 @@
+ @font-face {
+        font-family: 'dogica'; /* Choose a descriptive name for your font */
+        src: url('dogicapixel.ttf') format('woff2'), /* Path to your WOFF2 file */
+ }
+  @font-face {
+        font-family: 'dogicabold'; /* Choose a descriptive name for your font */
+        src: url('dogicapixelbold.ttf') format('woff2'), /* Path to your WOFF2 file */
+ }
+.scene1 { 
+  background-image: url("scene1.jpg");
+  background-position: center;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.vase {
+  position: absolute;
+  top: 20%;
+  left: 70%;
+  width: 12%;
+  height: auto;
+  opacity: 0;
+}
+
+.lamp {
+  position: absolute;
+  top: 42%;
+  left: 76%;
+  width: 8%;
+  height: auto;
+  opacity: 0;
+}
+
+.smallpic {
+  position: absolute;
+  top: 29%;
+  left: 44%;
+  width: 5%;
+  height: auto;
+  opacity: 0;
+}
+
+.scene2 { 
+  background-image: url("scene2.jpg");
+  background-position: center;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.soap {
+  position: absolute;
+  top: 57%;
+  left: 36%;
+  width: 4%;
+  height: auto;
+  opacity: 0;
+}
+.towel {
+  position: absolute;
+  top: 36%;
+  left: 24%;
+  width: 11%;
+  height: auto;
+  opacity: 0;
+}
+.cottonpads {
+  position: absolute;
+  top: 5%;
+  left: 92%;
+  width: 5%;
+  height: auto;
+  opacity: 0;
+}
+
+.scene3 { 
+  background-image: url("scene3.jpg");
+  background-position: center;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+.strainer {
+  position: absolute;
+  top: 38%;
+  left: 54%;
+  width: 5%;
+  height: auto;
+  opacity: 0;
+}
+.hydroflask {
+  position: absolute;
+  top: 75%;
+  left: 58%;
+  width: 4%;
+  height: auto;
+  opacity: 0;
+}
+
+.rolledoats {
+  position: absolute;
+  top: 75%;
+  left: 95%;
+  width: 5%;
+  height: auto;
+  opacity: 0;
+}
+.scene4 { 
+  background-image: url("scene4.jpg");
+  background-position: center;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.jpmorgan {
+  position: absolute;
+  top: 0%;
+  left: 87%;
+  width: 12%;
+  height: 25%;
+  opacity: 0;
+}
+.plasticbag {
+  position: absolute;
+  top: 80%;
+  left: 18%;
+  width: 3%;
+  height: auto;
+  opacity: 0;
+}
+.grandclock {
+  position: absolute;
+  top: 32%;
+  left: 51%;
+  width: 7%;
+  height: auto;
+  opacity: 0;
+}
+
+.scene5 { 
+  background-image: url("scene5.jpg");
+  background-position: center;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+.gloves {
+  position: absolute;
+  top: 70%;
+  left: 10%;
+  width: 10%;
+  height: auto;
+  opacity: 0;
+}
+.freetuition {
+  position: absolute;
+  top: 9%;
+  left: 67%;
+  width: 6%;
+  height: auto;
+  opacity: 0;
+}
+.emptyseats {
+  position: absolute;
+  top: 62%;
+  left: 55%;
+  width: 15%;
+  height: auto;
+  opacity: 0;
+}
+.scene6 { 
+  background-image: url("scene6.jpg");
+  background-position: center;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.pinkbottle {
+  position: absolute;
+  top: 82%;
+  left: 67%;
+  width: 2%;
+  height: auto;
+  opacity: 0;
+}
+.shirt {
+  position: absolute;
+  top: 65%;
+  left: 85%;
+  width: 7%;
+  height: auto;
+  opacity: 0;
+}
+.digiclock {
+  position: absolute;
+  top: 20%;
+  left: 16%;
+  width: 3%;
+  height: auto;
+  opacity: 0;
+}
+
+.scene7 { 
+  background-image: url("scene7.jpg");
+  background-position: center;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+.happyplace {
+  position: absolute;
+  top: 33%;
+  left: 0%;
+  width: 8%;
+  height: auto;
+  opacity: 0;
+}
+.handbag {
+  position: absolute;
+  top: 75%;
+  left: 78%;
+  width: 14%;
+  height: auto;
+  opacity: 0;
+}
+.outlet {
+  position: absolute;
+  top: 82%;
+  left: 66%;
+  width: 2%;
+  height: auto;
+  opacity: 0;
+}
+
+.scene8 { 
+  background-image: url("scene8.jpg");
+  background-position: center;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+.fijiwater {
+  position: absolute;
+  top: 80%;
+  left: 40%;
+  width: 3%;
+  height: auto;
+  opacity: 0;
+}
+.projector {
+  position: absolute;
+  top: 10%;
+  left: 83%;
+  width: 7%;
+  height: auto;
+  opacity: 0;
+}
+.laptop {
+  position: absolute;
+  top: 50%;
+  left: 32%;
+  width: 5%;
+  height: auto;
+  opacity: 0;
+}
+
+.scene9 { 
+  background-image: url("scene9.jpg");
+  background-position: center;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.treeshadow {
+  position: absolute;
+  top: 80%;
+  left: 25%;
+  width: 50%;
+  height: auto;
+  opacity: 0;
+}
+.childcross {
+  position: absolute;
+  top: 20%;
+  left: 68.5%;
+  width: 1.3%;
+  height: auto;
+  opacity: 0;
+}
+.stopsign {
+  position: absolute;
+  top: 20%;
+  left: 22%;
+  width: 7%;
+  height: auto;
+  opacity: 0;
+}
+
+.scene10 { 
+  background-image: url("scene10.jpg");
+  background-position: center;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  width: 100vw;
+  background-size: cover;       /* fills window, may crop */
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+.item {
+  position: absolute;
+  width: 60px;
+  cursor: pointer;
+}
+.item input { display: none; }
+.item img {
+  width: 100%;
+  transition: 0.3s;
+}
+.item input:checked + img {
+  filter: drop-shadow(0 0 10px gold); /* only glow */
+}
+
+a {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: white;
+  border: 2px solid black;
+  padding: 6px 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: black;
+  font-family: 'dogica', serif;
+  opacity: 0.7;
+}
+
+.bank {
+  position: absolute;
+  top: 5%;
+  left: 50%;                   /* start from the middle */
+  transform: translateX(-50%); 
+  opacity: 0.7;
+  border: 2px solid black;
+  border-radius: 25px;
+  background-color: white;
+  padding-left: 20px;
+  padding-right: 20px;
+
+  display: flex;
+  justify-content: center;  /* horizontal center */
+  align-items: center;      /* vertical center */
+  gap: 50px;                /* space between items (words) */
+
+  /* text settings */
+  text-align: center;
+  font-size: 15px;
+  font-family: 'dogica', serif;
+  line-height: 1.5;
+}
+.bank p.found {
+  text-decoration: line-through;
+  color: gray;
+}
+.caption {
+  position: absolute;
+  opacity: 0.7;
+  width: 15%;
+  top: 5%;
+  left: 8%;
+  border: 2px solid black;
+  border-radius: 25px;
+  background-color: white;
+  padding: 15px;
+  font-size: 15px;
+  font-family: 'dogica', serif;
+  line-height: 1.5;
+}
+.end {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  font-size: 30px;
+  font-family: 'dogicabold', serif;
+  line-height: 1.5;
+  color: yellow;
+   -webkit-text-stroke: 1.5px black;
+}
+
