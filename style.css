@@ -6,6 +6,16 @@
         font-family: 'dogicabold'; /* Choose a descriptive name for your font */
         src: url('dogicapixelbold.ttf') format('woff2'), /* Path to your WOFF2 file */
  }
+
+ .home { 
+  background-image: url("homebg.jpg");
+  background-position: center;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
 .scene1 { 
   background-image: url("scene1.jpg");
   background-position: center;
@@ -343,7 +353,7 @@ body {
 }
 
 a {
-  position: absolute;
+  
   bottom: 20px;
   right: 20px;
   background: white;
@@ -354,6 +364,11 @@ a {
   color: black;
   font-family: 'dogica', serif;
   opacity: 0.7;
+}
+.startandend {
+  position: absolute;
+  top: 60%;
+  left: 49%;
 }
 
 .bank {
