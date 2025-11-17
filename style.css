@@ -353,7 +353,7 @@ body {
 }
 
 a {
-  
+  position: absolute;
   bottom: 20px;
   right: 20px;
   background: white;
@@ -368,7 +368,9 @@ a {
 .startandend {
   position: absolute;
   top: 60%;
-  left: 49%;
+  left: 52%;
+  white-space: nowrap;
+  display: inline-block;
 }
 
 .bank {
